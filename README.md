@@ -265,7 +265,7 @@ Patient trust is non-negotiable in digital healthcare:
 ## 📂 Repository Structure
 
 ```text
-hackcbs/
+medeasy/
 ├── backend/
 │   ├── app/
 │   │   ├── ai/
@@ -304,7 +304,7 @@ hackcbs/
 
 ```bash
 # 1. Clone & enter repository
-git clone https://github.com/aparmitsrivastav01-hub/hackcbs.git && cd hackcbs
+git clone https://github.com/yashraj-rastogi/medeasy.git && cd medeasy
 
 # 2. Configure environment defaults
 cp backend/.env.example backend/.env
@@ -330,8 +330,8 @@ If you prefer activating a Python virtual environment and running servers in sep
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/aparmitsrivastav01-hub/hackcbs.git
-cd hackcbs
+git clone https://github.com/yashraj-rastogi/medeasy.git
+cd medeasy
 ```
 
 ### 2. Backend Setup (FastAPI)
